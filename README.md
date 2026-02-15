@@ -10,42 +10,54 @@ Projects are organised by **data role** and grouped by **business function** to 
 Focus: dashboards, KPI tracking, descriptive & diagnostic analytics
 
 ### 💰 Finance Analytics
-#### 💵 Content Revenue & Monetisation Dashboard
-- Analysed ad revenue, CPM trends, and monetisation performance
-- Identified high-performing content categories
+Projects focused on revenue, monetisation, and financial performance insights.
+
+### 📌 Spotify Listening Analytics Dashboard
+- Analysed listening behaviour across albums, artists, and tracks
+- Tracked engagement trends over time and weekday vs weekend usage
+- Demonstrated product monetisation and content consumption patterns
 
 🔗 **Project Link:**  
-➡️ https://github.com/yourusername/media-content-revenue-dashboard
+➡️ https://github.com/EileenIp/Spotify-Listening-Analytics-Dashboard
 
 ---
 
 ### 📈 Sales Analytics
-#### 📺 Advertising Sales Performance Analysis
-- Analysed ad inventory utilisation and fill rates
-- Identified sales performance drivers across content types
+Projects focused on customer acquisition, conversion, and revenue-driving activities.
+
+### 📌 Meta Ad Performance & Revenue Analytics Dashboard
+- Analysed ad funnel performance from impressions to purchases
+- Measured CTR, conversion rate, purchase rate, and budget efficiency
+- Compared performance across ad types, platforms, and demographics
 
 🔗 **Project Link:**  
-➡️ https://github.com/yourusername/media-ad-sales-analysis
+➡️ https://github.com/EileenIp/Meta-Ad-Performance-Revenue-Analytics-Dashboard
 
 ---
 
 ### 📣 Marketing Analytics
-#### 🎵 TikTok Video Virality Analysis (Australia)
-- Analysed watch time, likes-per-second, hashtags, and posting time
-- Identified drivers of organic reach and engagement
+Projects focused on campaign performance, channel effectiveness, and growth optimisation.
+
+### 📌 Social Media Marketing Performance Dashboard
+- Analysed revenue, spend, ROI, and conversions across marketing channels
+- Compared performance by product, region, and quarter
+- Identified high-performing channels to support budget optimisation
 
 🔗 **Project Link:**  
-➡️ https://github.com/yourusername/tiktok-viral-analysis
+➡️ https://github.com/EileenIp/Social-Media-Marketing-Performance-Dashboard
 
 ---
 
 ### 📦 Product Analytics
-#### 📊 Streaming Content Performance Dashboard
-- Analysed views, ratings, and completion rates
-- Identified content attributes linked to high retention
+Projects focused on User behaviour, engagement, and experience insights.
+
+### 📌 Hotel Customer Feedback Analytics Dashboard
+- Analysed customer satisfaction, NPS, and service quality metrics
+- Identified key drivers of guest experience across hotel services
+- Supported CX improvement and retention strategies
 
 🔗 **Project Link:**  
-➡️ https://github.com/yourusername/streaming-content-dashboard
+➡️ https://github.com/EileenIp/Hotel-Customer-Feedback-Analytics-Dashboard
 
 ---
 
