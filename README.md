@@ -1,146 +1,153 @@
-# 🎬 Media & Entertainment Analytics Projects
+# 🎬 Media & Entertainment Analytics Portfolio
 
-This section contains data projects focused on **content performance, audience behaviour, growth analytics, and product insights** within the media and entertainment industry (social media, streaming platforms, and digital content).
+> A collection of end-to-end data projects spanning **analytics**, **data science**, and **data engineering** — built around real-world content performance, audience behaviour, and digital media use cases.
 
-Projects are organised by **data role** and grouped by **business function** to highlight real-world business impact.
+---
+
+## 🗂️ Projects Overview
+
+| Domain | 📊 Data Analyst | 🧠 Data Scientist | 🛠️ Data Engineer |
+|--------|----------------|------------------|-----------------|
+| 💰 **Finance** | [Spotify Listening Analytics Dashboard](#-spotify-listening-analytics-dashboard) | [Revenue Forecasting for Media Content](#-revenue-forecasting-for-media-content) *(soon)* | [Media Revenue ETL Pipeline](#️-data-engineer-projects) *(soon)* |
+| 🏦 **Sales** | [Meta Ad Performance & Revenue Analytics](#-meta-ad-performance--revenue-analytics-dashboard) | [Ad Inventory Demand Prediction](#-ad-inventory-demand-prediction) *(soon)* | [Real-Time Ad Sales Data Pipeline](#️-data-engineer-projects) *(soon)* |
+| 📣 **Marketing** | [Social Media Marketing Performance](#-social-media-marketing-performance-dashboard) | [Audience Segmentation & Engagement Prediction](#-audience-segmentation--engagement-prediction) *(soon)* | [Social Media Engagement Data Pipeline](#️-data-engineer-projects) *(soon)* |
+| 📦 **Product** | [Hotel Customer Feedback Analytics](#-hotel-customer-feedback-analytics-dashboard) | [Content Recommendation System](#-content-recommendation-system) *(soon)* | [Event-Based Content Analytics Pipeline](#️-data-engineer-projects) *(soon)* |
 
 ---
 
 ## 📊 Data Analyst Projects
-Focus: dashboards, KPI tracking, descriptive & diagnostic analytics
-
-### 💰 Finance Analytics
-Projects focused on revenue, monetisation, and financial performance insights.
-
-### 📌 Spotify Listening Analytics Dashboard
-- Analysed listening behaviour across albums, artists, and tracks
-- Tracked engagement trends over time and weekday vs weekend usage
-- Demonstrated product monetisation and content consumption patterns
-
-🔗 **Project Link:**  
-➡️ https://github.com/EileenIp/Spotify-Listening-Analytics-Dashboard
 
 ---
 
-### 📈 Sales Analytics
-Projects focused on customer acquisition, conversion, and revenue-driving activities.
+### 💰 Spotify Listening Analytics Dashboard
 
-### 📌 Meta Ad Performance & Revenue Analytics Dashboard
-- Analysed ad funnel performance from impressions to purchases
-- Measured CTR, conversion rate, purchase rate, and budget efficiency
-- Compared performance across ad types, platforms, and demographics
+**What it does:** Uncovers listening habits and content consumption patterns to inform product monetisation decisions.
 
-🔗 **Project Link:**  
-➡️ https://github.com/EileenIp/Meta-Ad-Performance-Revenue-Analytics-Dashboard
+| | |
+|---|---|
+| 📌 **Key Analysis** | Listening behaviour across albums, artists, and tracks |
+| 🔍 **Insights** | Engagement trends over time, weekday vs weekend usage |
+| 👥 **Audience** | Product & monetisation teams |
 
----
-
-### 📣 Marketing Analytics
-Projects focused on campaign performance, channel effectiveness, and growth optimisation.
-
-### 📌 Social Media Marketing Performance Dashboard
-- Analysed revenue, spend, ROI, and conversions across marketing channels
-- Compared performance by product, region, and quarter
-- Identified high-performing channels to support budget optimisation
-
-🔗 **Project Link:**  
-➡️ https://github.com/EileenIp/Social-Media-Marketing-Performance-Dashboard
+[![View Project](https://img.shields.io/badge/View%20Project-Spotify%20Listening%20Analytics-blue?style=for-the-badge&logo=github)](https://github.com/EileenIp/Spotify-Listening-Analytics-Dashboard)
 
 ---
 
-### 📦 Product Analytics
-Projects focused on User behaviour, engagement, and experience insights.
+### 🏦 Meta Ad Performance & Revenue Analytics Dashboard
 
-### 📌 Hotel Customer Feedback Analytics Dashboard
-- Analysed customer satisfaction, NPS, and service quality metrics
-- Identified key drivers of guest experience across hotel services
-- Supported CX improvement and retention strategies
+**What it does:** Evaluates ad funnel efficiency from first impression through to purchase.
 
-🔗 **Project Link:**  
-➡️ https://github.com/EileenIp/Hotel-Customer-Feedback-Analytics-Dashboard
+| | |
+|---|---|
+| 📌 **Key Analysis** | Ad funnel performance from impressions to purchases |
+| 🔍 **Insights** | CTR, conversion rate, purchase rate, and budget efficiency |
+| 👥 **Audience** | Paid media & growth teams |
+
+[![View Project](https://img.shields.io/badge/View%20Project-Meta%20Ad%20Performance-blue?style=for-the-badge&logo=github)](https://github.com/EileenIp/Meta-Ad-Performance-Revenue-Analytics-Dashboard)
+
+---
+
+### 📣 Social Media Marketing Performance Dashboard
+
+**What it does:** Identifies which marketing channels and regions deliver the strongest ROI.
+
+| | |
+|---|---|
+| 📌 **Key Analysis** | Revenue, spend, ROI, and conversions across marketing channels |
+| 🔍 **Insights** | Performance by product, region, and quarter |
+| 👥 **Audience** | Marketing strategy & budget planning teams |
+
+[![View Project](https://img.shields.io/badge/View%20Project-Social%20Media%20Marketing-blue?style=for-the-badge&logo=github)](https://github.com/EileenIp/Social-Media-Marketing-Performance-Dashboard)
+
+---
+
+### 📦 Hotel Customer Feedback Analytics Dashboard
+
+**What it does:** Turns guest feedback into actionable CX improvements using satisfaction and NPS data.
+
+| | |
+|---|---|
+| 📌 **Key Analysis** | Customer satisfaction, NPS, and service quality metrics |
+| 🔍 **Insights** | Key drivers of guest experience across hotel services |
+| 👥 **Audience** | CX, retention & operations teams |
+
+[![View Project](https://img.shields.io/badge/View%20Project-Hotel%20Customer%20Feedback-blue?style=for-the-badge&logo=github)](https://github.com/EileenIp/Hotel-Customer-Feedback-Analytics-Dashboard)
 
 ---
 
 ## 🧠 Data Scientist Projects
-Focus: predictive modelling, machine learning, experimentation
 
-### 💰 Finance & Pricing
-#### 🧮 Revenue Forecasting for Media Content
-- Built forecasting models for ad and subscription revenue
-- Evaluated seasonality and content release effects
-
-🔗 **Project Link:**  
-➡️ https://github.com/yourusername/media-revenue-forecasting
+> *(Under Construction — check back for updates)*
 
 ---
 
-### 📈 Sales Forecasting
-#### 📊 Ad Inventory Demand Prediction
-- Predicted ad demand across platforms and time periods
-- Improved sales planning and pricing decisions
+### 🧮 Revenue Forecasting for Media Content
 
-🔗 **Project Link:**  
-➡️ https://github.com/yourusername/ad-demand-forecasting
+**What it does:** Forecasts ad and subscription revenue with seasonality and content release effects factored in.
 
----
-
-### 📣 Marketing Science
-#### 🎯 Audience Segmentation & Engagement Prediction
-- Clustered users by content consumption behaviour
-- Predicted engagement likelihood for targeted promotion
-
-🔗 **Project Link:**  
-➡️ https://github.com/yourusername/audience-segmentation
+| | |
+|---|---|
+| 📌 **Key Analysis** | Ad and subscription revenue forecasting |
+| 🔍 **Insights** | Seasonality patterns and content release impact on revenue |
+| 👥 **Audience** | Finance & content strategy teams |
 
 ---
 
-### 📦 Product Science
-#### 🧠 Content Recommendation System
-- Built collaborative filtering recommendations
-- Evaluated impact on watch time and retention
+### 📊 Ad Inventory Demand Prediction
 
-🔗 **Project Link:**  
-➡️ https://github.com/yourusername/content-recommendation-system
+**What it does:** Predicts ad demand across platforms and time periods to sharpen sales planning.
 
----
-
-## 🛠 Data Engineer Projects
-Focus: pipelines, data modelling, scalability, automation
-
-### 💰 Finance Data Engineering
-#### 🏗 Media Revenue ETL Pipeline
-- Built ETL pipelines for ad and subscription revenue
-- Delivered analytics-ready financial tables
-
-🔗 **Project Link:**  
-➡️ https://github.com/yourusername/media-revenue-pipeline
+| | |
+|---|---|
+| 📌 **Key Analysis** | Ad demand across platforms and time periods |
+| 🔍 **Insights** | Improved sales planning and pricing decisions |
+| 👥 **Audience** | Ad sales & pricing teams |
 
 ---
 
-### 📈 Sales Data Engineering
-#### 🔄 Real-Time Ad Sales Data Pipeline
-- Streamed ad sales events for near real-time reporting
-- Supported operational sales dashboards
+### 🎯 Audience Segmentation & Engagement Prediction
 
-🔗 **Project Link:**  
-➡️ https://github.com/yourusername/ad-sales-pipeline
+**What it does:** Clusters users by content behaviour and predicts engagement likelihood for targeted promotion.
 
----
-
-### 📣 Marketing Data Engineering
-#### 📡 Social Media Engagement Data Pipeline
-- Ingested and processed social media metrics
-- Enabled scalable marketing analytics
-
-🔗 **Project Link:**  
-➡️ https://github.com/yourusername/social-engagement-pipeline
+| | |
+|---|---|
+| 📌 **Key Analysis** | User clustering by content consumption behaviour |
+| 🔍 **Insights** | Engagement likelihood for targeted promotion |
+| 👥 **Audience** | Marketing science & growth teams |
 
 ---
 
-### 📦 Product Data Engineering
-#### 🧱 Event-Based Content Analytics Pipeline
-- Designed user event schemas for streaming platforms
-- Enabled reliable product analytics at scale
+### 🧠 Content Recommendation System
 
-🔗 **Project Link:**  
-➡️ https://github.com/yourusername/content-event-pipeline
+**What it does:** Builds collaborative filtering recommendations to improve watch time and retention.
+
+| | |
+|---|---|
+| 📌 **Key Analysis** | Collaborative filtering for content recommendations |
+| 🔍 **Insights** | Impact on watch time and user retention |
+| 👥 **Audience** | Product & engineering teams |
+
+---
+
+## 🛠️ Data Engineer Projects
+
+> *(Under Construction — check back for updates)*
+
+| Project | Domain | Description |
+|---------|--------|-------------|
+| 🏗️ **Media Revenue ETL Pipeline** | 💰 Finance | ETL pipelines for ad and subscription revenue delivering analytics-ready financial tables |
+| 🔄 **Real-Time Ad Sales Data Pipeline** | 🏦 Sales | Streamed ad sales events for near real-time reporting and operational dashboards |
+| 📡 **Social Media Engagement Data Pipeline** | 📣 Marketing | Ingested and processed social media metrics for scalable marketing analytics |
+| 🧱 **Event-Based Content Analytics Pipeline** | 📦 Product | User event schemas for streaming platforms enabling reliable product analytics at scale |
+
+---
+
+## 🧰 Tech Stack
+
+| Category | Tools |
+|----------|-------|
+| **Languages** | Python, SQL |
+| **Visualisation** | Power BI, Tableau |
+| **ML & Stats** | scikit-learn, pandas, NumPy, collaborative filtering |
+| **Media & Ads** | Funnel analytics, NPS analysis, audience segmentation |
+| **Data Engineering** | ETL pipelines, event schemas, real-time streaming |
